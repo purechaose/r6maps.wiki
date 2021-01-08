@@ -19,7 +19,7 @@ Every map requires that you add the following:
 
 The map images should be added to `site/img/{name}/{name}-{floorIndex}.jpg`, where `name` is the name of the map, and `floorIndex` is such that if a floor number is mentioned ingame (e.g. `2F Balcony`) it will match the map.
 
-To ensure the map is scaled correctly for the icons, ensure that the floor hatches in the map images are 29x29px on the image (the more recent maps have poorer resolution and therefore must be rescaled to match).
+To ensure the map is scaled correctly for the icons, ensure that the floor hatches in the map images are 29x29px on the image (the more recent maps have poorer resolution and therefore must be rescaled to match). I've been using [gimp](https://www.gimp.org/) for image editing.
 
 ## Map Thubnail
 
@@ -39,6 +39,8 @@ body[loaded-map="{name}"] &.{name} p {
 Both should go towards the bottom where the rest of the maps have their respective settings. 
 
 ## General Data
+
+For editing the code, I use [VS Code](https://code.visualstudio.com/) with javascript plugins (including an eslint plugin).
 
 There are two locations for data. The first is `dev/lang-terms/lang-terms.js`. This has all the text in english. Find `mapNames` and add the new map's names to the object, and then find `mapRooms`, and add an object with the names of the rooms. The breaks (`<br/>`) will be added later as necessary.
 
